@@ -27,6 +27,6 @@ Through this research, several core techniques became foundational to the projec
 *   **Motion through Noise and Forces:** I learned to harness `Turbulence`, `Vector Fields`, and various force nodes to transform simple particle emitters into chaotic, organic phenomena essential for wind and storms.
 *   **Shader Graph Integration:** A major discovery was the ability to drive VFX particle appearances with custom shaders. Having focused my previous portfolio on Shader Graph, this was an exciting revelation. It meant I could consolidate my existing skills and push the visual uniqueness of my effects even further by creating custom materials that react to the particle system. This integration of two complex systems became a cornerstone of my creative process.
 
-<img width="1175" height="661" alt="cropped-VFX_SG_GRAPHS" src="https://github.com/user-attachments/assets/446ff5cc-a864-45cf-9e2c-bd9bb6c08480" />
+<img width="979" height="550" alt="cropped-VFX_SG_GRAPHS" src="https://github.com/user-attachments/assets/446ff5cc-a864-45cf-9e2c-bd9bb6c08480" />
 
 *Caption: Integrating a custom Shader Graph material into a VFX Graph output node to achieve a unique, stylized particle appearance.*
