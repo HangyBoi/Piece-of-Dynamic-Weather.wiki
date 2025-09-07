@@ -12,7 +12,7 @@ The tornado was the project's centerpiece, requiring a multi-disciplinary approa
 
 <img width="995" height="622" alt="image" src="https://github.com/user-attachments/assets/3decb044-e474-48d2-bd37-22f348767016" />
 
-*Caption: UV and Wireframe View of the 3D Tornado Model*
+*Caption: UV and Wireframe View of the 3D Tornado Model.*
 
 ---
 
@@ -31,7 +31,7 @@ My initial attempts to have particles emit trails were unsuccessful in VFX Graph
 
 ![windTypes_Unity](https://github.com/user-attachments/assets/5fbfd59b-1e7e-4f1e-ad0e-3df9d7b72f90)
 
-*Caption: Top View. Left - Looping Wind, Right - Directional Wind. The final wind trail effect, built on a two-part leader-follower system*
+*Caption: Top View. Left - Looping Wind, Right - Directional Wind. The final wind trail effect, built on a two-part leader-follower system.*
 
 ---
 
@@ -46,4 +46,4 @@ This modular approach not only saved a tremendous amount of time but also reinfo
 
 <img width="1045" height="589" alt="image" src="https://github.com/user-attachments/assets/4fbdd29b-33c1-4560-be24-311d72dccc1e" />
 
-*Caption: Two identic graphs, two very different effects. The wind system (left) was repurposed to create the lightning (right) by using different values in the exposed parameters*
+*Caption: Two identic graphs, two very different effects. The wind system (left) was repurposed to create the lightning (right) by using different values in the exposed parameters.*
