@@ -1,25 +1,29 @@
-# Learning Outcome 1: Foundational Research in VFX Graph
+# Learning Outcome 1: Research & Foundation
 
-> I will conduct a focused study on Unity's VFX Graph, exploring its node-based system, GPU particle simulation capabilities, and integration with Shader Graph... My research will specifically target techniques for creating dynamic environmental effects... I will analyze how such effects are implemented in existing games, deconstructing examples of wind systems, tornado/vortex effects, and lightning...
+> I will conduct a focused study on Unity's VFX Graph... My research will specifically target techniques for creating dynamic environmental effects... I will analyze how such effects are implemented in existing games, deconstructing examples of wind systems, tornado/vortex effects, and lightning...
 
 ---
 
-### Approach and Key Discoveries
+### Approach: Navigating a Niche Technology
 
-My journey into VFX Graph began with a direct, hands-on approach. Rather than starting with the more basic Particle System, I dove straight into VFX Graph to understand its capabilities for high-density, GPU-accelerated effects. This "trial-by-fire" method was challenging but quickly revealed the immense power of the node-based workflow. A key early discovery was the importance of understanding core particle principles (spawning, lifetime, velocity, forces), which became a parallel thread of study throughout the project.
+My journey into VFX Graph began with a direct, hands-on approach. I intentionally bypassed Unity's older Particle System to immerse myself in the modern, GPU-driven workflow. This proved to be a significant challenge. VFX Graph is a relatively new and niche specialization within Unity development, which meant that high-quality learning resources were scarce. The learning process became a cycle of exploring official Unity projects, scouring forums, and deconstructing the work of other artists to understand the fundamental principles and terminology.
 
-### Deconstructing Techniques
+### Deconstructing Professional Examples
 
-The research phase focused heavily on deconstructing practical examples from tutorials by leading VFX artists, most notably [Gabriel Aguiar](https://www.youtube.com/@GabrielAguiarProd). This involved not just watching, but actively replicating the core logic for key phenomena:
+Without a clear, linear learning path, the most effective method was to deconstruct existing professional work. I analyzed countless videos from VFX artists on YouTube and studied the environmental effects in games like *Outer Wilds* and *Genshin Impact*, which make extensive use of large-scale, stylized weather.
 
-*   **Swirling Motion:** Understanding how to use nodes like `Vector Field` and forces like `Attractor` and `Add Velocity (Rotation)` to create the foundational swirling motion required for a vortex.
-*   **Turbulence and Noise:** Learning how `Turbulence` and `Periodic Total Time` nodes can be used to break up rigid, predictable particle movement and introduce natural, chaotic flow—essential for realistic wind, rain, and lightning.
-*   **Particle Trails:** Investigating techniques for generating trails from particles to create the visual language of fast-moving wind gusts and lightning bolts.
-*   **Exposing Parameters:** A crucial discovery was the ability to expose graph properties to the Inspector. This laid the groundwork for the dynamic control system planned in Learning Outcome 3.
+[INSERT GIF/VIDEO OF TORNADOES FROM OUTER WILDS OR OTHER INSPIRATION]
+*Caption: Analyzing the layered tornado effects in 'Outer Wilds' was key to understanding their visual construction.*
 
-[INSERT SCREENSHOT OF AN EARLY PROTOTYPE OR A COMPLEX NODE GRAPH FROM A TUTORIAL YOU RECREATED]
-*Caption: An early prototype focusing on achieving a basic vortex motion.*
+This deconstruction process was not just about imitation; it was about translation. Often, I would find a technique demonstrated in the older Particle System and take on the proud challenge of re-engineering it within the node-based logic of VFX Graph.
 
-### Visual Language
+### Key Technical Discoveries
 
-Analysis of existing games and media showed that powerful weather effects are built in layers. A tornado isn't just a funnel; it's a core vortex, orbiting debris, a ground-level dust cloud, and surrounding chaotic winds. This layered approach became the guiding principle for the creation phase in Learning Outcome 2.
+Through this research, several core techniques became foundational to the project:
+
+*   **Layered Construction:** Professional effects are rarely monolithic. A tornado is a combination of a core funnel, orbiting debris, a ground-level dust cloud, and ambient winds. This layered philosophy became the blueprint for my own effects.
+*   **Motion through Noise and Forces:** I learned to harness `Turbulence`, `Vector Fields`, and various force nodes to transform simple particle emitters into chaotic, organic phenomena essential for wind and storms.
+*   **Shader Graph Integration:** A major discovery was the ability to drive VFX particle appearances with custom shaders. Having focused my previous portfolio on Shader Graph, this was an exciting revelation. It meant I could consolidate my existing skills and push the visual uniqueness of my effects even further by creating custom materials that react to the particle system. This integration of two complex systems became a cornerstone of my creative process.
+
+[INSERT SCREENSHOT OF A VFX GRAPH USING A CUSTOM SHADER GRAPH MATERIAL]
+*Caption: Integrating a custom Shader Graph material into a VFX Graph output node to achieve a unique, stylized particle appearance.*
