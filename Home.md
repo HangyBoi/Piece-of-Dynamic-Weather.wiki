@@ -28,6 +28,6 @@ The primary objective was to master the fundamentals of VFX Graph and apply them
 
 ### Navigation
 
-*   **[[Learning Outcome 1: Research & Foundation]]**
-*   **[[Learning Outcome 2: VFX Creation]]**
-*   **[[Learning Outcome 3: System Integration]]**
+*   **[[LO1: Research & Foundation]]**
+*   **[[LO2: VFX Creation]]**
+*   **[[LO3: System Integration]]**
