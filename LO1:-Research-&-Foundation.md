@@ -17,6 +17,8 @@ Without a clear, linear learning path, the most effective method was to deconstr
 
 This deconstruction process was not just about imitation; it was about translation. Often, I would find a technique demonstrated in the older Particle System and take on the proud challenge of re-engineering it within the node-based logic of VFX Graph.
 
+---
+
 ### Key Technical Discoveries
 
 Through this research, several core techniques became foundational to the project:
@@ -26,4 +28,5 @@ Through this research, several core techniques became foundational to the projec
 *   **Shader Graph Integration:** A major discovery was the ability to drive VFX particle appearances with custom shaders. Having focused my previous portfolio on Shader Graph, this was an exciting revelation. It meant I could consolidate my existing skills and push the visual uniqueness of my effects even further by creating custom materials that react to the particle system. This integration of two complex systems became a cornerstone of my creative process.
 
 <img width="1175" height="661" alt="cropped-VFX_SG_GRAPHS" src="https://github.com/user-attachments/assets/446ff5cc-a864-45cf-9e2c-bd9bb6c08480" />
+
 *Caption: Integrating a custom Shader Graph material into a VFX Graph output node to achieve a unique, stylized particle appearance.*
