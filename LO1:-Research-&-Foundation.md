@@ -10,7 +10,7 @@ My journey into VFX Graph began with a direct, hands-on approach. I intentionall
 
 ### Deconstructing Professional Examples
 
-Without a clear, linear learning path, the most effective method was to deconstruct existing professional work. I analyzed countless videos from VFX artists on YouTube and studied the environmental effects in games like *Outer Wilds* and *Genshin Impact*, which make extensive use of large-scale, stylized weather.
+Without a clear, linear learning path, the most effective method was to deconstruct existing professional work. I analyzed countless videos from VFX artists on YouTube and studied the environmental effects in games like *Outer Wilds*, *Peak* and *Genshin Impact*, which make extensive use of large-scale, stylized weather.
 
 [INSERT GIF/VIDEO OF TORNADOES FROM OUTER WILDS OR OTHER INSPIRATION]
 *Caption: Analyzing the layered tornado effects in 'Outer Wilds' was key to understanding their visual construction.*
