@@ -14,7 +14,8 @@ The heart of the integration is a C# script named `WeatherOrchestrator.cs`. This
 2.  **Mapping Intensity to Parameters:** In its `Update()` loop, it translates the master `stormIntensity` value into the appropriate values for dozens of individual VFX parameters across all effects (e.g., rain drop rate, tornado scale, wind speed).
 3.  **Handling Logic and Transitions:** It manages the activation and deactivation of entire effects based on intensity thresholds (e.g., the tornado only appears when intensity is > 0.5).
 
-[INSERT GIF OF THE INSPECTOR, SHOWING THE `stormIntensity` SLIDER BEING DRAGGED AND THE EFFECTS IN THE SCENE VIEW RESPONDING IN REAL-TIME]
+![SliderTornado-ezgif com-optimize](https://github.com/user-attachments/assets/8534be55-c1dd-4393-9e85-bf3dd09ef721)
+
 *Caption: The Weather Orchestrator in action. A single slider controls the entire storm.*
 
 ### The Code Behind the Storm
@@ -81,4 +82,4 @@ void FixedUpdate()
 
 By integrating all visual and physical components under a single, elegant control script, I successfully created the dynamic and transitional weather system I set out to achieve. The final result is a polished video reel that effectively showcases my acquired skills in VFX Graph, C# scripting, and technical art integration.
 
-[EMBED YOUR FINAL YOUTUBE/VIMEO SHOWCASE VIDEO HERE AGAIN]
+![tornado_Final-ezgif com-optimize](https://github.com/user-attachments/assets/e5f17109-b456-4e5c-9bcd-cf93e26c7f65)
