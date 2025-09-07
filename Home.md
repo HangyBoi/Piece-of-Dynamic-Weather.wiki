@@ -31,5 +31,8 @@ The primary objective was to master the fundamentals of VFX Graph and apply them
 This project was structured around three core learning outcomes, each documented in detail on a separate page.
 
 *   **[[LO1: Research & Foundation]]**
+    *   *Deconstructing professional techniques and navigating the challenges of a new, niche technology.*
 *   **[[LO2: VFX Creation]]**
+    *   *Building the project's hero assets, from 3D modeling and shader integration to advanced particle system design.*
 *   **[[LO3: System Integration]]**
+    *   *Bringing all the effects to life with a central C# controller to create a single, dynamic system.*
