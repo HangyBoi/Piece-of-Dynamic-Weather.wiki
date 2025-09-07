@@ -8,7 +8,7 @@ Welcome to the documentation for my Personal Portfolio project. This project is 
 
 The final result is a cohesive weather event, transitioning from a gentle breeze to a full-blown storm, complete with a powerful tornado, driving rain, and atmospheric lightning.
 
-[EMBED YOUR FINAL YOUTUBE/VIMEO SHOWCASE VIDEO HERE]
+![tornadoHomePage-compressed](https://github.com/user-attachments/assets/f12f6b58-d2e2-4d4d-bfa6-8db53b1a3c7a)
 
 ---
 
