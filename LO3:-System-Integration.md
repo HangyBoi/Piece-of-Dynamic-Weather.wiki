@@ -12,7 +12,7 @@ The heart of the integration is a C# script named `WeatherOrchestrator.cs`. This
 
 1.  **Providing a Master Control:** It exposes a single `stormIntensity` slider (a float from 0.0 to 1.0) in the Inspector.
 2.  **Mapping Intensity to Parameters:** In its `Update()` loop, it translates the master `stormIntensity` value into the appropriate values for dozens of individual VFX parameters across all effects (e.g., rain drop rate, tornado scale, wind speed).
-3.  **Handling Logic and Transitions:** It manages the activation and deactivation of entire effects based on intensity thresholds (e.g., the tornado only appears when intensity is > 0.2).
+3.  **Handling Logic and Transitions:** It manages the activation and deactivation of entire effects based on intensity thresholds (e.g., the tornado only appears when intensity is > 0.5).
 
 [INSERT GIF OF THE INSPECTOR, SHOWING THE `stormIntensity` SLIDER BEING DRAGGED AND THE EFFECTS IN THE SCENE VIEW RESPONDING IN REAL-TIME]
 *Caption: The Weather Orchestrator in action. A single slider controls the entire storm.*
@@ -51,8 +51,34 @@ private void HandleTornadoSystem()
 }
 ```
 
+### The Tornado Controller: Physics in Motion
+
+A key part of the system is the `TornadoController.cs` script, which is responsible for the tornado's movement and its physical interaction with the world. The Weather Orchestrator directly controls this script's public properties, ensuring the tornado's behavior matches its visual intensity.
+
+For example, the orchestrator scales the `maxAttractionForce` property on the controller, making the tornado's pull on objects weaker when it's small and stronger as it grows to full power.
+
+```csharp
+// Snippet from TornadoController.cs, responsible for physics interaction.
+void FixedUpdate()
+{
+    // The Orchestrator controls the value of maxAttractionForce.
+    if (maxAttractionForce <= 0) return;
+
+    Collider[] colliders = Physics.OverlapSphere(pullingCenter.position, attractionRadius);
+    foreach (var collider in colliders)
+    {
+        Rigidbody rb = collider.GetComponent<Rigidbody>();
+        if (rb != null)
+        {
+            // ... physics calculations ...
+            rb.AddForce(directionToCenter * maxAttractionForce * forceMultiplier);
+        }
+    }
+}
+```
+
 ### Final Result: A Polished Showcase
 
-By integrating all the effects under a single controller, I successfully created the dynamic transitions I set out to achieve. The final result is a polished video reel that effectively showcases the system's ability to create a compelling and evolving weather event, fulfilling the final deliverable of the project.
+By integrating all visual and physical components under a single, elegant control script, I successfully created the dynamic and transitional weather system I set out to achieve. The final result is a polished video reel that effectively showcases my acquired skills in VFX Graph, C# scripting, and technical art integration.
 
 [EMBED YOUR FINAL YOUTUBE/VIMEO SHOWCASE VIDEO HERE AGAIN]
