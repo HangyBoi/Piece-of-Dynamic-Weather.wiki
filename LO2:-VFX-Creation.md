@@ -10,10 +10,16 @@ The tornado was the project's centerpiece, requiring a multi-disciplinary approa
 
 *   **3D Modeling & UVs:** Inspired by my research, I understood the tornado needed multiple layers: a core funnel, a bottom ring, and a top ring. I modeled and UV-unwrapped these components from scratch in Blender. This was a daunting task for a non-artist, but the ability to create a custom mesh and then bring it to life with VFX was a mind-blowing realization of the power of a technical art pipeline.
 
+<img width="1294" height="809" alt="image" src="https://github.com/user-attachments/assets/3decb044-e474-48d2-bd37-22f348767016" />
+
+*Caption: UV and Wireframe View of the 3D Tornado Model*
+
+---
+
 *   **Solving a Technical Art Hurdle:** A significant challenge arose with texture application. My custom shader used scrolling noise to create the illusion of rotation. However, procedural noise often created visible seams on the UV edges of my cylindrical meshes. After numerous attempts with different UV layouts and shader-based triplanar mapping, I discovered the solution lay in the texture itself. By using a **tileable** noise texture, I could scroll it diagonally across the UVs, creating a seamless and convincing rotation effect that successfully hid the seams. While a procedural solution might offer more variation, this was a critical, practical solution that allowed the project to move forward.
 
-[INSERT GIF OF THE TORNADO, HIGHLIGHTING THE SEAMLESS SCROLLING TEXTURE]
-*Caption: The final tornado effect, with the seamless texture rotation on the custom 3D model.*
+![tornado_Seam-ezgif com-optimize](https://github.com/user-attachments/assets/b6966caa-4fd3-46b6-ab47-a7a3c1bdacc9)
+*Caption: Switching seamless and procedural (defective) textures on the custom 3D model.*
 
 ### The Versatile Wind System: An Architectural Breakthrough
 
