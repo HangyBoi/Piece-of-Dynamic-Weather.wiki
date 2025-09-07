@@ -1,6 +1,6 @@
 # Dynamic Weather System in Unity using VFX Graph
 
-Welcome to the documentation for my Personal Portfolio 3 project. This project is a deep dive into Unity's Visual Effect Graph, focusing on the creation of a dynamic, controllable, and atmospheric weather system. The entire system is orchestrated by a central C# script, allowing for real-time control over a range of environmental effects.
+Welcome to the documentation for my Personal Portfolio project. This project is a deep dive into Unity's Visual Effect Graph, focusing on the creation of a dynamic, controllable, and atmospheric weather system. The entire system is orchestrated by a central C# script, allowing for real-time control over a range of environmental effects.
 
 ---
 
@@ -16,7 +16,7 @@ The final result is a cohesive weather event, transitioning from a gentle breeze
 
 The primary objective was to master the fundamentals of VFX Graph and apply them to create a portfolio-quality piece. This involved three core learning outcomes:
 1.  **Foundational Research:** Understanding the principles of VFX Graph and deconstructing professional environmental effects.
-2.  **Core VFX Creation:** Building the hero assets—a versatile wind system and a complex, stylized tornado.
+2.  **Core VFX Creation:** Building the hero assets - a versatile wind system and a complex, stylized tornado.
 3.  **System Integration:** Orchestrating all the created effects into a single, dynamic system driven by code.
 
 ### Key Features
