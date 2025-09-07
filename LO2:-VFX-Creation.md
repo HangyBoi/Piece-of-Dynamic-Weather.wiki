@@ -44,6 +44,6 @@ A key takeaway from this project was the incredible versatility of VFX Graph. In
 
 This modular approach not only saved a tremendous amount of time but also reinforced the power of a well-designed, parameterized system.
 
-<img width="1254" height="707" alt="image" src="https://github.com/user-attachments/assets/4fbdd29b-33c1-4560-be24-311d72dccc1e" />
+<img width="1045" height="589" alt="image" src="https://github.com/user-attachments/assets/4fbdd29b-33c1-4560-be24-311d72dccc1e" />
 
 *Caption: Two identic graphs, two very different effects. The wind system (left) was repurposed to create the lightning (right) by using different values in the exposed parameters*
