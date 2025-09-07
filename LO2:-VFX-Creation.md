@@ -21,14 +21,19 @@ The tornado was the project's centerpiece, requiring a multi-disciplinary approa
 ![tornado_Seam-ezgif com-optimize](https://github.com/user-attachments/assets/b6966caa-4fd3-46b6-ab47-a7a3c1bdacc9)
 *Caption: Switching seamless and procedural (defective) textures on the custom 3D model.*
 
+---
+
 ### The Versatile Wind System: An Architectural Breakthrough
 
 Creating a believable wind trail effect was one of the most challenging and rewarding parts of the project.
 
 My initial attempts to have particles emit trails were unsuccessful in VFX Graph. The breakthrough came with an architectural redesign: I created a system of invisible "leader" particles that would calculate a complex, turbulent path. These leaders would then trigger GPU events to generate visible, smooth particle strips in their wake. This two-part system was highly performant and produced a rich, organic visual. The final step was to polish this system and expose all key parameters—direction, turbulence, color, and lifetime—to create the truly "versatile" wind system I had planned.
 
-[INSERT GIF SHOWCASING THE ELEGANT MOTION OF THE WIND TRAIL SYSTEM]
-*Caption: The final wind trail effect, built on a two-part leader-follower system.*
+![windTypes_Unity](https://github.com/user-attachments/assets/5fbfd59b-1e7e-4f1e-ad0e-3df9d7b72f90)
+
+*Caption: Top View. Left - Looping Wind, Right - Directional Wind. The final wind trail effect, built on a two-part leader-follower system*
+
+---
 
 ### Atmospheric Enhancements: The Power of Reusability
 
@@ -39,5 +44,6 @@ A key takeaway from this project was the incredible versatility of VFX Graph. In
 
 This modular approach not only saved a tremendous amount of time but also reinforced the power of a well-designed, parameterized system.
 
-[INSERT A COMPOSITE IMAGE SHOWING THE WIND AND LIGHTNING SIDE-BY-SIDE TO HIGHLIGHT THEIR SIMILAR STRUCTURE BUT DIFFERENT APPEARANCE]
-*Caption: One core graph, two very different effects. The wind system (left) was repurposed to create the lightning (right).*
+<img width="1254" height="707" alt="image" src="https://github.com/user-attachments/assets/4fbdd29b-33c1-4560-be24-311d72dccc1e" />
+
+*Caption: Two identic graphs, two very different effects. The wind system (left) was repurposed to create the lightning (right) by using different values in the exposed parameters*
