@@ -10,7 +10,7 @@ The tornado was the project's centerpiece, requiring a multi-disciplinary approa
 
 *   **3D Modeling & UVs:** Inspired by my research, I understood the tornado needed multiple layers: a core funnel, a bottom ring, and a top ring. I modeled and UV-unwrapped these components from scratch in Blender. This was a daunting task for a non-artist, but the ability to create a custom mesh and then bring it to life with VFX was a mind-blowing realization of the power of a technical art pipeline.
 
-<img width="995" height="622" alt="image" src="https://github.com/user-attachments/assets/3decb044-e474-48d2-bd37-22f348767016" />
+<img alt="image" src="https://github.com/user-attachments/assets/3decb044-e474-48d2-bd37-22f348767016" />
 
 *Caption: UV and Wireframe View of the 3D Tornado Model.*
 
